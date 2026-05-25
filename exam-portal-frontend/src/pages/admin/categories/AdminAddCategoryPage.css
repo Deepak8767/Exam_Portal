@@ -1,0 +1,290 @@
+/* =========================
+   PAGE LAYOUT
+========================= */
+
+.adminAddCategoryPage__container {
+
+  display: flex;
+
+  min-height: 100vh;
+
+  background: #f8fafc;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.adminAddCategoryPage__sidebar {
+
+  flex-shrink: 0;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.adminAddCategoryPage__content {
+
+  flex: 1;
+
+  padding: 40px;
+
+  overflow-x: hidden;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.adminAddCategoryPage__header {
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.adminAddCategoryPage__header h2 {
+
+  margin: 0;
+
+  font-size: 2rem;
+
+  font-weight: 700;
+
+  color: #0f172a;
+}
+
+.adminAddCategoryPage__header p {
+
+  margin-top: 8px;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.adminAddCategoryPage__card {
+
+  border: none !important;
+
+  border-radius: 24px !important;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+
+  overflow: hidden;
+}
+
+.adminAddCategoryPage__card .card-body {
+
+  padding: 40px;
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.adminAddCategoryPage__card label {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-weight: 600;
+
+  color: #334155;
+
+  margin-bottom: 10px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.custom-input,
+.custom-textarea {
+
+  border-radius: 14px !important;
+
+  border: 1px solid #dbeafe !important;
+
+  background: #f8fafc !important;
+
+  padding: 14px 16px !important;
+
+  font-size: 15px !important;
+
+  transition: all 0.3s ease !important;
+}
+
+.custom-input {
+
+  height: 52px;
+}
+
+.custom-textarea {
+
+  resize: none;
+}
+
+.custom-input:focus,
+.custom-textarea:focus {
+
+  box-shadow: none !important;
+
+  border-color: #2563eb !important;
+
+  background: white !important;
+}
+
+/* =========================
+   BUTTON GROUP
+========================= */
+
+.button-group {
+
+  display: flex;
+
+  gap: 16px;
+
+  margin-top: 30px;
+
+  flex-wrap: wrap;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.adminAddCategoryPage__content--button {
+
+  flex: 1;
+
+  min-width: 180px;
+
+  height: 54px;
+
+  border: none !important;
+
+  border-radius: 14px !important;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  ) !important;
+
+  color: white !important;
+
+  font-size: 15px !important;
+
+  font-weight: 600 !important;
+
+  display: flex !important;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  transition: all 0.3s ease !important;
+}
+
+.adminAddCategoryPage__content--button:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+}
+
+/* CANCEL */
+
+.adminAddCategoryPage__content--button.cancel {
+
+  background: linear-gradient(
+    135deg,
+    #ef4444,
+    #f87171
+  ) !important;
+}
+
+.adminAddCategoryPage__content--button.cancel:hover {
+
+  box-shadow: 0 10px 20px rgba(239,68,68,0.25);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 992px) {
+
+  .adminAddCategoryPage__content {
+
+    padding: 25px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  .adminAddCategoryPage__container {
+
+    flex-direction: column;
+  }
+
+  .adminAddCategoryPage__content {
+
+    padding: 20px;
+  }
+
+  .adminAddCategoryPage__header h2 {
+
+    font-size: 1.6rem;
+  }
+
+  .adminAddCategoryPage__card .card-body {
+
+    padding: 25px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+
+  .adminAddCategoryPage__content {
+
+    padding: 15px;
+  }
+
+  .adminAddCategoryPage__header {
+
+    padding: 22px;
+  }
+
+  .adminAddCategoryPage__card .card-body {
+
+    padding: 20px;
+  }
+
+  .button-group {
+
+    flex-direction: column;
+  }
+
+  .adminAddCategoryPage__content--button {
+
+    width: 100%;
+  }
+}

@@ -1,0 +1,270 @@
+/* =========================
+   GLOBAL LAYOUT
+========================= */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar-user {
+  background: #0f172a;
+  color: white;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  border-right: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 4px 0 25px rgba(15, 23, 42, 0.08);
+  z-index: 100;
+}
+
+.sidebar-user.open {
+  width: 260px;
+}
+
+.sidebar-user.close {
+  width: 78px;
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 18px;
+  min-height: 80px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+/* =========================
+   MENU BUTTON
+========================= */
+
+.menu-btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.06);
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  font-size: 18px;
+}
+
+.menu-btn:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+/* =========================
+   MENU
+========================= */
+
+.sidebar-menu {
+  flex: 1;
+  padding: 18px 10px;
+  overflow-y: auto;
+}
+
+.sidebar-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #cbd5e1;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  border-radius: 14px;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.sidebar-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10%;
+  width: 4px;
+  height: 80%;
+  border-radius: 20px;
+  background: #3b82f6;
+  opacity: 0;
+  transition: all 0.25s ease;
+}
+
+.sidebar-link:hover {
+  background: rgba(255,255,255,0.06);
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.sidebar-link.active {
+  background: linear-gradient(
+    90deg,
+    rgba(37,99,235,0.18),
+    rgba(59,130,246,0.08)
+  );
+  color: white;
+}
+
+.sidebar-link.active::before {
+  opacity: 1;
+}
+
+/* =========================
+   ICON + TEXT
+========================= */
+
+.sidebar-icon {
+  font-size: 20px;
+  min-width: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-text {
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.sidebar-footer {
+  padding: 16px 12px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.edit-btn,
+.logout-btn {
+  width: 100%;
+  border: none;
+  padding: 13px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.edit-btn {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37,99,235,0.3);
+}
+
+.logout-btn {
+  background: #dc2626;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+.sidebar-menu::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-menu::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.12);
+  border-radius: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+  .sidebar-user.open {
+    width: 220px;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+
+  .sidebar-user {
+    position: fixed;
+    left: 0;
+    z-index: 999;
+  }
+
+  .sidebar-user.close {
+    width: 0;
+  }
+
+  .main-content {
+    width: 100%;
+    padding: 14px;
+  }
+}

@@ -1,0 +1,154 @@
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+  backdrop-filter: blur(14px);
+  background: rgba(15, 23, 42, 0.92);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.custom-navbar {
+  padding: 14px 24px;
+  background: transparent !important;
+}
+
+/* =========================
+   BRAND LOGO
+========================= */
+
+.brand-logo {
+  font-size: 1.7rem !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  letter-spacing: 0.5px;
+  transition: all 0.25s ease;
+}
+
+.brand-logo:hover {
+  color: #3b82f6 !important;
+  transform: scale(1.02);
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-btn {
+  color: #cbd5e1 !important;
+  font-weight: 500 !important;
+  margin-left: 12px;
+  padding: 10px 18px !important;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.06);
+  color: #ffffff !important;
+}
+
+/* =========================
+   REGISTER BUTTON
+========================= */
+
+.register-btn {
+  background: #2563eb;
+  color: white !important;
+}
+
+.register-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   USER PROFILE
+========================= */
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.06);
+  padding: 10px 16px;
+  border-radius: 12px;
+  color: white;
+}
+
+.user-icon {
+  font-size: 22px;
+  color: #60a5fa;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* =========================
+   TOGGLER
+========================= */
+
+.navbar-toggler {
+  border: none !important;
+  background: rgba(255,255,255,0.08);
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(100);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 992px) {
+
+  .custom-navbar {
+    padding: 14px 16px;
+  }
+
+  .brand-logo {
+    font-size: 1.4rem !important;
+  }
+
+  .nav-btn {
+    margin: 8px 0;
+  }
+
+  .user-profile {
+    margin-top: 10px;
+    width: fit-content;
+  }
+}
+
+@media screen and (max-width: 576px) {
+
+  .brand-logo {
+    font-size: 1.2rem !important;
+  }
+
+  .custom-navbar {
+    padding: 12px 14px;
+  }
+
+  .user-name {
+    font-size: 13px;
+  }
+}

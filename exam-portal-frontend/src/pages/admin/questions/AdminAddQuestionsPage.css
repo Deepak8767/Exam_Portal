@@ -1,0 +1,105 @@
+/* ============================================
+   ADMIN ADD QUESTIONS PAGE STYLES
+   ============================================ */
+
+.adminAddQuestionPage__container {
+    display: flex;
+    min-height: calc(100vh - 80px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.adminAddQuestionPage__sidebar {
+    position: sticky;
+    top: 80px;
+    flex: 0.15;
+    height: calc(100vh - 80px);
+    flex-shrink: 0;
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.adminAddQuestionPage__content {
+    margin: 0;
+    padding: 40px;
+    flex: 0.85;
+    background: transparent;
+}
+
+.adminAddQuestionPage__content h2 {
+    color: var(--dark-color);
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.adminAddQuestionPage__content form {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.adminAddQuestionPage__content--button {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 20px auto;
+    background: linear-gradient(135deg, #6c63ff 0%, #4ecdc4 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+    width: 100%;
+}
+
+.adminAddQuestionPage__content--button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(108, 99, 255, 0.4);
+}
+
+.adminAddQuestionPage__content--button.cancel {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff4757 100%);
+    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+}
+
+.adminAddQuestionPage__content--button.cancel:hover {
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .adminAddQuestionPage__container {
+        flex-direction: column;
+    }
+
+    .adminAddQuestionPage__sidebar {
+        position: static;
+        height: auto;
+        flex: 1;
+        border-right: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .adminAddQuestionPage__content {
+        padding: 25px 15px;
+        flex: 1;
+    }
+
+    .adminAddQuestionPage__content form {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .adminAddQuestionPage__content {
+        padding: 15px 10px;
+    }
+
+    .adminAddQuestionPage__content form {
+        padding: 15px;
+    }
+
+    .adminAddQuestionPage__content--button {
+        padding: 10px 16px;
+    }
+}

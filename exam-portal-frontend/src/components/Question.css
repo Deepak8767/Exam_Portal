@@ -1,0 +1,189 @@
+/* ============================================
+   QUESTION COMPONENT STYLES
+   ============================================ */
+
+.question__container {
+    width: 100% !important;
+    margin-top: 20px;
+    border: 2px solid var(--border-color);
+    border-left: 5px solid var(--primary-color);
+    padding: 25px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f9f9f9 0%, #ffffff 100%);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.question__container:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border-color: var(--secondary-color);
+}
+
+.question__content {
+    margin: 15px 0;
+}
+
+.question__content h4 {
+    color: var(--dark-color);
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.question__options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.question__options--2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.question__options--optionDiv {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.question__options--optionDiv:hover {
+    border-color: var(--primary-color);
+    background: rgba(108, 99, 255, 0.05);
+}
+
+.question__options--optionDiv input[type="radio"] {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.question__options--optionDiv input[type="radio"]:checked + .question__options--optionText {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.question__options--optionDiv input[type="radio"]:checked {
+    accent-color: var(--primary-color);
+}
+
+.question__options--optionText {
+    margin-left: 15px;
+    color: var(--text-dark);
+    font-size: 1rem;
+    line-height: 1.4;
+    transition: all 0.3s ease;
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid var(--border-color);
+}
+
+.question__content--editButtons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* Admin Edit/Delete Buttons */
+.btn-sm {
+    padding: 8px 16px !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6c63ff 0%, #4ecdc4 100%) !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff4757 100%) !important;
+    color: white !important;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .question__container {
+        padding: 20px;
+        margin-top: 15px;
+    }
+
+    .question__options--optionDiv {
+        padding: 12px;
+    }
+
+    .question__options--optionText {
+        margin-left: 12px;
+        font-size: 0.95rem;
+    }
+
+    .question__content--editButtons {
+        gap: 8px;
+    }
+
+    .btn-sm {
+        padding: 6px 12px !important;
+        font-size: 0.85rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .question__container {
+        padding: 15px;
+        border-left-width: 4px;
+    }
+
+    .question__content h4 {
+        font-size: 1rem;
+    }
+
+    .question__options--optionDiv {
+        padding: 10px;
+    }
+
+    .question__options--optionDiv input[type="radio"] {
+        width: 16px;
+        height: 16px;
+    }
+
+    .question__options--optionText {
+        margin-left: 10px;
+        font-size: 0.9rem;
+    }
+
+    .question__content--editButtons {
+        flex-direction: column;
+    }
+
+    .btn-sm {
+        width: 100%;
+        padding: 8px 12px !important;
+    }
+}
